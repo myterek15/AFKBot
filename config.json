@@ -5,8 +5,8 @@
 	},
 
 	"server":{
-		"address":"127.0.0.1",
-		"port":25565
+		"address":"1xders.aternos.me",
+		"port":15776
 	},
 
 	"keyword":{
